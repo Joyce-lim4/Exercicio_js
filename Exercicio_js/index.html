@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1> Exercícios JavaScript</h1>
+    </header>
+
+    <section class="exercicio" id="ex1">
+        <h2> Questão 1- Faça um programa que receba como entrada o nome e o salário de um funcionário e que
+calcule o novo valor do salário do funcionário, levando em conta que esse teve um aumento
+de 25%.</h2>
+        <div class="inputs">
+            <input type="text" id="nome1" placeholder="Nome do funcionário">
+            <input type="number" id="salario1" placeholder="R$ Salário atual" step="0.01">
+            <button onclick="aumentoSalario()">Calcular</button>
+        </div>
+        <div id="resultado1" class="resultado"></div>
+    </section>
+
+    <section class="exercicio" id="ex2">
+        <h2>Questão 2 - Faça um programa que leia o tempo de duração de um evento em uma fábrica expresso em
+segundos e mostre-o expresso em horas, minutos e segundos.</h2>
+        <div class="inputs">
+            <input type="number" id="segundos" placeholder="Segundos">
+            <button onclick="converterTempo()">Converter</button>
+        </div>
+        <div id="resultado2" class="resultado"></div>
+    </section>
+
+    <section class="exercicio" id="ex3">
+        <h2>Questão 3 -Faça um programa que receba o número de horas trabalhadas e o valor
+do salário mínimo. </h2>
+        <div class="inputs">
+            <input type="number" id="horas" placeholder="Horas trabalhadas">
+            <input type="number" id="salMinimo" placeholder="Salário mínimo" step="0.01">
+            <button onclick="calcularSalarioHoras()">Calcular</button>
+        </div>
+        <div id="resultado3" class="resultado"></div>
+    </section>
+
+    <section class="exercicio" id="ex4" >
+        <h3>Questão 4- Um trabalhador recebeu seu salário e depositou em sua contra bancária. Esse trabalhador
+emitiu dois cheques e agora deseja saber seu saldo atual. Sabe-se que cada operação bancária de retirada paga CPMF de 0,38%
+e o saldo inicial da conta estava zerado. Faça um programa que calcule o saldo atual deste
+trabalhador.</h3>  
+<div class="inputs">
+    <input type="number" id="salario" placeholder="Salário depositado" step="0.01">
+    <input type="number" id="cheque1" placeholder="1º Cheque" step="0.01">
+    <input type="number" id="cheque2" placeholder="2º Cheque" step="0.01">
+    <button onclick="calcularSaldo()">Calcular Saldo</button>
+    <div id="resultado4" class="resultado"></div>
+</div>
+
+</section>
+<section>
+   <div class="exercicio" id="ex5">
+    <h3>Questão 5- Em uma padaria, o padeiro deseja saber qual o custo de fabricação do pão francês para
+calcular por quanto terá que vender o pão, tendo um lucro de 30%. Sabendo-se que a receita
+do pão leva farinha, água e fermento, faça um programa que leia: a quantidade de quilos de
+farinha, o valor do quilo de farinha, a quantidade de litros de água, o valor do litro de água, a
+quantidade de quilowatt hora de energia, o valor do quilowatt hora e o percentual do
+imposto que o padeiro paga pelo pão. Calcule o preço de custo, o valor de venda e escreva
+estes valores.</h3>
+    <input type="number" id="farinhaKg" placeholder="Kg farinha">
+    <input type="number" id="valorFarinha" placeholder="Valor/kg" step="0.01">
+    <input type="number" id="aguaL" placeholder="Litros água">
+    <input type="number" id="valorAgua" placeholder="Valor/litro" step="0.01">
+    <input type="number" id="energia" placeholder="KWH energia">
+    <input type="number" id="valorKwh" placeholder="Valor/KWH" step="0.01">
+    <input type="number" id="imposto" placeholder="Imposto %" step="0.01">
+    <button onclick="calcularPao()">Calcular</button>
+    <div id="resultado5" class="resultado"></div>
+</div>
+</section>
+
+<section>
+<div class="exercicio" id="ex6">
+    <h3>Questão 6-Uma locadora aluga seus carros com uma taxa fixa por dia, uma taxa por km rodado e
+desconto de 10% na taxa fixa de aluguel por dia. Faça um programa que leia a taxa fixa por
+dia, a taxa por km rodado, o número de dias e o número de quilômetros rodados. Calcule e
+escreva o valor total do aluguel, o valor do desconto, o número de dias e a quilometragem
+rodada.</h3>
+    <input type="number" id="taxaDia" placeholder="Taxa fixa/dia" step="0.01">
+    <input type="number" id="taxaKm" placeholder="Taxa/km" step="0.01">
+    <input type="number" id="dias" placeholder="Dias">
+    <input type="number" id="kmRodados" placeholder="KM rodados" step="0.1">
+    <button onclick="calcularLocadora()">Calcular</button>
+    <div id="resultado6" class="resultado"></div>
+</div>
+
+</section>
+
+
+<section>
+    <div class="exercicio" id="ex7">
+    <h3>Questão7- Dona Joaninha é muito esquecida e sempre paga suas contas depois da data do vencimento.
+Ela gostaria de ter um programa que lhe poupasse do trabalho de calcular o valor da multa e
+dos juros quando fosse pagar uma conta. Resolva o problema de dona Joaninha: faça um
+programa que recebe o valor da conta, o número de dias em atraso e o valor da multa e dos
+juros por dia de atraso. O programa deverá calcular o valor a ser pago. </h3>
+    <input type="number" id="valorConta" placeholder="Valor conta" step="0.01">
+    <input type="number" id="diasAtraso" placeholder="Dias atraso">
+    <input type="number" id="multaFixa" placeholder="Multa fixa" step="0.01">
+    <input type="number" id="jurosDia" placeholder="Juros/dia %" step="0.01">
+    <button onclick="calcularAtraso()">Calcular</button>
+    <div id="resultado7" class="resultado"></div>
+</div>
+</section>
+
+<section>
+    <div class="exercicio" id="ex8">
+    <h3>Questão 8- Criar um programa que leia o nome, a conta e o saldo bancário total do semestre de uma pessoa e
+que calcule a tarifa bancária em que o mesmo se enquadra:
+• Básica (saldo médio mensal inferior a R$ 1.000,00) tarifa de R$ 25,00;
+• Prata (saldo médio mensal entre R$ 1.000,01 e R$ 2.000,00) tarifa de R$ 20,00;
+• Ouro (saldo médio mensal entre R$ 2.000,01 e R$ 3.500,00) tarifa de R$ 13,00;
+• Prêmio (saldo médio mensal superior a R$ 3.500,00) tarifa isenta</h3>
+    <input type="text" id="nomeCliente" placeholder="Nome cliente">
+    <input type="number" id="saldoSemestre" placeholder="Saldo semestre" step="0.01">
+    <button onclick="calcularTarifa()">Calcular Tarifa</button>
+    <div id="resultado8" class="resultado"></div>
+</div>
+</section>
+<section>
+    <section class="exercicio" id="ex9">
+    <h2>Questão 9-A Companhia de Pulverização Faz Tudo Ltda utiliza aviões para pulverizar lavouras. Os custos de
+pulverização dependem do tipo de praga e da área contratada conforme o esquema:
+• Tipo 1: pulverização contra ervas daninhas, R$ 5,00 por acre;
+• Tipo 2: pulverização contra gafanhotos, R$ 10,00 por acre;
+• Tipo 3: pulverização contra broca, R$ 15,00 por acre;
+• Tipo 4: pulverização contra tudo acima, R$ 25,00 por acre.  Se a área a ser pulverizada é maior que 300 acres, o fazendeiro recebe um desconto de 5%. Em
+adição, qualquer fazendeiro cujo custo total, sem desconto, ultrapasse R$ 1.750,00 recebe um
+desconto de 10% sobre o valor que ultrapassar os R$ 1.750,00. Se ambos os descontos se aplicam,
+aquele relacionado a área é calculado em primeiro lugar.
+Preparar um algoritmo que leia as seguintes informações:
+• Nome do fazendeiro;
+• Tipo de pulverização (de 1 a 4);
+• Área a ser pulverizada.
+O algoritmo deve ainda calcular o custo final da pulverização e escrever o nome do fazendeiro e o
+valor a ser pago.  </h2>
+    <div class="inputs">
+        <input type="text" id="nomeFazendeiro" placeholder="Nome do fazendeiro">
+        <input type="number" id="tipoPulver" placeholder="Tipo (1-4)" min="1" max="4">
+        <input type="number" id="areaAcres" placeholder="Área em acres" step="0.01" min="0.01">
+        <button onclick="calcularPulverizacao()"> Calcular Custo</button>
+        <button onclick="exemploPulverizacao()"> Exemplo</button>
+    </div>
+    <div id="resultado9" class="resultado"></div>
+</section>
+</section>
+
+
+<section class="exercicio" id="ex10">
+    <h2>Questão 10- Uma distribuidora de combustíveis irá aumentar o combustível em função da quantidade comprada
+anualmente por seus clientes. Os postos que consomem em média até 50.000 litros de combustível
+mês, terão aumento de 20%. Os postos que consomem acima desta média, 12% de aumento. A
+distribuidora irá fornecer o nome do posto e seu consumo anual. Calcule e escreva qual será o preço
+do litro de combustível para o posto, considerando-se que hoje a distribuidora cobra R$2,13 por litro. </h2>
+    <div class="inputs">
+        <input type="text" id="nomePosto" placeholder="Nome do posto">
+        <input type="number" id="consumoAnual" placeholder="Consumo anual (litros)">
+        <button onclick="calcularCombustivel()">Calcular</button>
+    </div>
+    <div id="resultado10" class="resultado"></div>
+</section>
+
+<section class="exercicio" id="ex11">
+    <h2>Questão 11- Faça um programa que mostre todos os números inteiros pares entre um intervalo.   </h2>
+    <div class="inputs">
+        <input type="number" id="inicioPares" placeholder="Início">
+        <input type="number" id="fimPares" placeholder="Fim">
+        <button onclick="mostrarPares()">Mostrar Pares</button>
+    </div>
+    <div id="resultado11" class="resultado"></div>
+</section>
+
+<section class="exercicio" id="ex12">
+    <h2>Questão 12-Faça um programa que verifique e mostre os números entre 1000 e 2000 (inclusive) que, quando
+divididos por 11, produzam resto igual a 5.</h2>
+    <button onclick="mostrarResto5()">Executar</button>
+    <div id="resultado12" class="resultado"></div>
+</section>
+
+
+<section class="exercicio" id="ex13">
+    <h2>Questão 13- Escreva um programa que leia um conjunto de números inteiros e termine quando for introduzido o
+número zero, indicando, quantos números foram introduzidos e qual é o maior e o menor número
+introduzidos. </h2>
+    <input type="number" id="numeroInput" placeholder="Digite número (0=parar)">
+    <button onclick="processarNumero()">Adicionar</button>
+    <button onclick="resetNumeros()">Reset</button>
+    <div id="resultado13" class="resultado"></div>
+</section>
+
+<section class="exercicio" id="ex14">
+    <h2>Questão 14- Uma loja tem 15 clientes cadastrados e deseja enviar uma correspondência a cada um deles
+anunciando um bônus especial. Faça um programa que leia o nome do cliente e o valor de suas
+compras no ano passado. Calcule e mostre, para cada cliente, um bônus de 10% se o valor das
+compras for menor que R$ 1.000,00 e de 15%, caso contrário. </h2>
+    <input type="text" id="nomeCliente14" placeholder="Nome cliente">
+    <input type="number" id="compras14" placeholder="Compras R$" step="0.01">
+    <button onclick="calcularBonus()">Calcular Bônus</button>
+    <div id="resultado14" class="resultado"></div>
+</section>
+
+<section class="exercicio" id="ex15">
+    <h2>Questão 15- Faça um programa que receba a idade de dez pessoas e que calcule e mostre a quantidade de pessoas
+com idade maior ou igual a 18 anos. </h2>
+    <input type="number" id="idade15" placeholder="Idade">
+    <button onclick="adicionarIdade()">Adicionar</button>
+    <button onclick="calcularMaiores()">Finalizar (10 pessoas)</button>
+    <div id="resultado15" class="resultado"></div>
+</section>
+
+<section class="exercicio" id="ex16">
+    <h2>Questão 16- Faça um programa que receba a idade, a altura e o peso de 25 pessoas. Calcule e mostre:
+• a quantidade de pessoas com idade superior a 50 anos;
+• a médias das alturas das pessoas com idade entre 10 e 20 anos;
+• a percentagem de pessoas com peso inferior a 40 quilos entre todas as pessoas analisadas.</h2>
+    <div class="inputs">
+        <input type="number" id="idade16" placeholder="Idade">
+        <input type="number" id="altura16" placeholder="Altura (m)" step="0.01">
+        <input type="number" id="peso16" placeholder="Peso (kg)" step="0.01">
+        <button onclick="adicionarPessoa()">Adicionar</button>
+        <button onclick="calcularEstatisticas()">Finalizar (25 pessoas)</button>
+    </div>
+    <div id="resultado16" class="resultado"></div>
+</section>
+
+
+   
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
